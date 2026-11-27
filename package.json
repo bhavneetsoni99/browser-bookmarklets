@@ -1,0 +1,12 @@
+{
+  "name": "browser-bookmarklets",
+  "version": "1.0.0",
+  "description": "Optimized, maintainable browser bookmarklets for Robinhood, Facebook, Instagram",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node test.js"
+  },
+  "keywords": ["bookmarklet", "browser", "automation", "robinhood", "facebook", "instagram"],
+  "license": "MIT"
+}
